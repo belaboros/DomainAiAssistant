@@ -17,10 +17,10 @@ dev = [
   "pytest==9.2.0",
   "pip-audit==2.10.1",
   "types-jsonschema==4.26.0.20261006",
-  "types-pyyaml==6.0.12.20261113",
+  "types-pyyaml==6.0.12.20261122",
   "linkml==1.12.1",
   "pyshacl==0.40.2",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [tool.uv]
