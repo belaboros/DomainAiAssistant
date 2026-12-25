@@ -9,18 +9,18 @@ dependencies = ["ontology-builder"]
 
 [dependency-groups]
 dev = [
-  "ruff==0.17.6",
-  "mypy==2.4.1",
+  "ruff==0.17.8",
+  "mypy==2.5.0",
   "import-linter==2.17",
-  "grimp==3.20",
+  "grimp==3.21",
   "radon==6.0.1",
   "pytest==9.2.0",
   "pip-audit==2.10.1",
   "types-jsonschema==4.26.0.20261006",
-  "types-pyyaml==6.0.12.20261113",
+  "types-pyyaml==6.0.12.20261217",
   "linkml==1.12.1",
   "pyshacl==0.40.2",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [tool.uv]
